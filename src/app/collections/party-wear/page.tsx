@@ -18,13 +18,36 @@ interface Product {
 
 // Sample products for Party Wear
 const products: Product[] = [
+ {
+    id: 4,
+    excerpt: "Black frill maxi dress for casual parties.",
+    details: "Soft fabric with flowing frills, comfortable yet stylish.",
+    src: "/images/image4.png",
+    category: "Party Wear",
+  },
+
+{
+  id: 22,
+  excerpt: "Gorgeous party suit with lace detailing.",
+  details: "High-quality Silk , ideal for special occasions and celebrations.",
+  src: "/images/image22.png",
+  category: "Party Wear",
+},
+{  
+  id : 23,
+  excerpt: "Blue party sui t ",
+  details: "Made from premium silk, perfect for festive events and evening parties.",
+  src: "/images/image23.png",
+  category: "Party Wear",
+},
+ 
   {
     id: 1,
     excerpt: "Elegant pink party dress with lace details.",
     details: "Made from high-quality chiffon fabric, perfect for evening parties and celebrations.",
     src: "/images/image1.png",
     category: "Party Wear",
-  },
+  }, 
   {
     id: 2,
     excerpt: "Stylish  sequined dress for special occasions.",
@@ -39,13 +62,14 @@ const products: Product[] = [
     src: "/images/image3.png",
     category: "Party Wear",
   },
-  {
-    id: 4,
-    excerpt: "Black frill maxi dress for casual parties.",
-    details: "Soft fabric with flowing frills, comfortable yet stylish.",
-    src: "/images/image4.png",
-    category: "Party Wear",
-  },
+    {
+  id: 21,
+  excerpt: "Blue party suit .",
+  details: "Soft chiffon fabric, perfect for evening parties and festive occasions.",
+  src: "/images/image21.png",
+  category: "Party Wear",
+},
+ 
   {
     id: 5,
     excerpt: "Velvet dress with full sleeves.",
@@ -106,7 +130,7 @@ const products: Product[] = [
   id: 13,
   excerpt: "Modern  party suit with sequin embellishments.",
   details: "Designed for parties and special events, combining elegance and style.",
-  src: "/images/image13.png",
+  src: "/images/Image13.png",
   category: "Party Wear",
 },
 {
@@ -128,6 +152,29 @@ const products: Product[] = [
   excerpt: "Black Maxi party suit with embroidered floral patterns.",
   details: "High-quality chiffon fabric designed for celebrations and special events.",
   src: "/images/image16.png",
+  category: "Party Wear",
+},
+{
+  id: 18,
+  excerpt: "Elegent Maxi.",
+  details: "Perfect for Parties.",
+  src: "/images/image18.png",
+  category: "Party Wear", 
+},
+
+{
+  id: 19,
+  excerpt: "Stylish Maxi With beautiful sleeves.",
+  details: "Lightweight chiffon fabric, perfect for festive and evening occasions.",
+  src: "/images/image19.png",
+  category: "Party Wear",
+},
+
+{
+  id: 20,
+  excerpt: "Chic party suit with embroidered accents.",
+  details: "Made from premium chiffon fabric, ideal for celebrations and special events.",  
+  src: "/images/image20.png",
   category: "Party Wear",
 },
 
